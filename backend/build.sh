@@ -4,10 +4,12 @@ set -o errexit
 pip install -r requirements.txt
 
 cd ../frontend
-# Force a clean install every build: a cached node_modules from a different
-# platform (or a prior broken build) triggers npm's optional-dependency bug
-# (github.com/npm/cli/issues/4828), leaving rolldown's native binding missing.
+# Force a fully clean install every build: a cached node_modules AND a cached
+# ~/.npm download cache (Render persists both between builds) can carry over a
+# broken/wrong-platform entry for rolldown's native binding, triggering npm's
+# long-standing optional-dependency bug (github.com/npm/cli/issues/4828).
 rm -rf node_modules package-lock.json
+npm cache clean --force
 npm install
 npm run build
 cd ../backend
