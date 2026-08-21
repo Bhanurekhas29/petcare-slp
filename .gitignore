@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.pyc
+backend_venv/
+*.sqlite3
+backend/staticfiles/
+backend/media/
+backend/frontend_build/
+
+# Env
+.env
+
+# Node
+frontend/node_modules/
+frontend/dist/
+
+# Editor/OS
+.DS_Store
+Thumbs.db

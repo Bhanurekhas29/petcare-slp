@@ -1,0 +1,125 @@
+@import "tailwindcss";
+
+@theme {
+  /* Powder blue scale — page/section backgrounds */
+  --color-sky-50: #f4fbfe;
+  --color-sky-100: #e8f3fb;
+  --color-sky-200: #d3edf7;
+  --color-sky-300: #aee0f0;
+  --color-sky-400: #7ecbe3;
+  --color-sky-500: #4fb3d9;
+
+  /* Orange — the one accent color */
+  --color-orange-100: #fdeee0;
+  --color-orange-400: #f7a86e;
+  --color-orange-500: #f28c47;
+  --color-orange-600: #dd7530;
+
+  /* Ink — text color only, never a background block */
+  --color-ink: #14293b;
+  --color-muted: #5c7690;
+
+  --font-display: "Poppins", ui-sans-serif, system-ui, sans-serif;
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+
+  --shadow-card: 0 4px 16px -8px rgba(20, 41, 59, 0.12);
+  --shadow-card-lg: 0 20px 44px -16px rgba(20, 41, 59, 0.22);
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: var(--font-sans);
+  background-color: var(--color-sky-100);
+  color: var(--color-ink);
+  -webkit-font-smoothing: antialiased;
+}
+
+h1, h2, h3, h4, .font-display {
+  font-family: var(--font-display);
+}
+
+::selection {
+  background-color: var(--color-orange-100);
+  color: var(--color-ink);
+}
+
+/* ---------- Scroll reveal ---------- */
+
+.reveal {
+  opacity: 0;
+  transform: translateY(28px);
+  transition: opacity 0.7s cubic-bezier(0.16, 1, 0.3, 1), transform 0.7s cubic-bezier(0.16, 1, 0.3, 1);
+}
+.reveal.in-view {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* ---------- Shine sweep (button hover) ---------- */
+
+.shine {
+  position: relative;
+  overflow: hidden;
+  isolation: isolate;
+}
+.shine::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  background: linear-gradient(
+    115deg,
+    transparent 30%,
+    rgba(255, 255, 255, 0.5) 48%,
+    rgba(255, 255, 255, 0.5) 52%,
+    transparent 70%
+  );
+  transform: translateX(-130%);
+  pointer-events: none;
+}
+.shine:hover::after {
+  transform: translateX(130%);
+  transition: transform 0.85s cubic-bezier(0.22, 1, 0.36, 1);
+}
+.shine::after {
+  transition: transform 0s;
+}
+
+@keyframes pulse-dot {
+  0%, 100% { opacity: 1; transform: scale(1); }
+  50% { opacity: 0.5; transform: scale(0.75); }
+}
+.animate-pulse-dot {
+  animation: pulse-dot 1.8s ease-in-out infinite;
+}
+
+/* ---------- Reveal variants ---------- */
+
+.reveal.reveal-zoom {
+  transform: scale(0.82);
+}
+.reveal.reveal-zoom.in-view {
+  transform: scale(1);
+}
+
+.reveal.reveal-flip {
+  transform: perspective(800px) rotateX(-35deg) translateY(18px);
+  transform-style: preserve-3d;
+}
+.reveal.reveal-flip.in-view {
+  transform: perspective(800px) rotateX(0) translateY(0);
+}
+
+/* ---------- Idle badge glow (independent of scroll reveal) ---------- */
+
+@keyframes badge-glow {
+  0%, 100% { box-shadow: 0 10px 22px -8px rgba(242, 121, 42, 0.55), 0 0 0 0 rgba(242, 121, 42, 0.35); }
+  50% { box-shadow: 0 10px 22px -8px rgba(242, 121, 42, 0.55), 0 0 0 8px rgba(242, 121, 42, 0); }
+}
+.animate-badge-glow {
+  animation: badge-glow 2.6s ease-in-out infinite;
+}
+
