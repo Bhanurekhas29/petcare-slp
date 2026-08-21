@@ -2,7 +2,7 @@ services:
   - type: web
     name: puff-and-paws
     runtime: python
-    plan: starter
+    plan: free
     rootDir: backend
     buildCommand: "./build.sh"
     startCommand: "gunicorn petcare.wsgi:application"
@@ -18,10 +18,10 @@ services:
       - key: CSRF_TRUSTED_ORIGINS
         value: "https://*.onrender.com"
       - key: NODE_VERSION
-        value: 20.11.1
-      - key: DATA_DIR
-        value: /var/data
-    disk:
-      name: data
-      mountPath: /var/data
-      sizeGB: 1
+        value: 22.11.0
+    # No persistent disk on the free plan: DATA_DIR falls back to the app's own
+    # (ephemeral) folder. bootstrap.py re-seeds the DB + media from the repo's
+    # seed_data.json / seed_media on every deploy where the DB comes up empty,
+    # so the site always comes back looking right — it just means any edits
+    # made from the live admin won't survive a redeploy. Add a paid plan +
+    # disk back (see git history / README) if that becomes a problem.

@@ -11,6 +11,10 @@ backend/.env
 frontend/node_modules/
 frontend/dist/
 backend/frontend_build/
+# Committed lockfile pins Windows-only native optional deps (rolldown/oxide),
+# which breaks npm install on Render's Linux build image. Let each environment
+# resolve its own lockfile instead.
+frontend/package-lock.json
 
 # Editor/OS
 .DS_Store

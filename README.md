@@ -35,28 +35,36 @@ Django serves the built React app, `/admin/`, and `/api/` all from one port.
 
 ## Deploying to Render
 
-`render.yaml` defines a single web service (`rootDir: backend`, `build.sh`, gunicorn) plus a
-**1GB persistent disk** mounted at `/var/data`. Both the sqlite database and all uploaded
-media (images/videos) live on that disk via the `DATA_DIR` env var, so they survive every
-deploy and restart — this requires Render's paid **Starter** plan or above; the free plan
-cannot attach a persistent disk.
+`render.yaml` defines a single **free-plan** web service (`rootDir: backend`, `build.sh`,
+gunicorn). The free plan has no persistent disk, so the sqlite database and uploaded media
+live in the app's own ephemeral folder (`DATA_DIR` defaults to the backend directory) — that
+storage survives idle spin-down/spin-up, but a **new deploy resets it to empty**.
 
 **Steps:**
 1. Push this repo to GitHub.
 2. In Render, choose **New → Blueprint**, point it at the repo — it reads `render.yaml`
-   automatically and provisions the web service + disk.
-3. First deploy runs `build.sh`, which installs deps, builds the frontend, migrates the
+   automatically and provisions the free web service.
+3. Every deploy runs `build.sh`, which installs deps, builds the frontend, migrates the
    database, then runs `python manage.py bootstrap`:
    - creates the `admin` / `admin12345` superuser
-   - on a **brand-new** database only, loads `backend/content/fixtures/seed_data.json`
-     (all current section content) and copies `backend/content/seed_media/` (the hero/process
-     videos, team/product/gallery photos, etc. you already uploaded locally) onto the
-     persistent disk at the exact paths the fixture references — so the live site looks
-     identical to your local one on first boot, no manual re-upload needed.
-   - on every later redeploy, `bootstrap` sees the database already has content and skips
-     the seed step entirely, so nothing you edit from the live admin is ever overwritten.
+   - whenever the database comes up **empty** (every fresh deploy, since there's no disk),
+     loads `backend/content/fixtures/seed_data.json` (all section content) and copies
+     `backend/content/seed_media/` (hero/process videos, team/product/gallery photos, etc.)
+     into place — so the live site always comes back looking exactly like your local one,
+     no manual re-upload needed.
+   - if the database already has content (e.g. you redeploy without the disk having reset),
+     `bootstrap` skips seeding so it never overwrites live admin edits.
 4. Visit `https://<your-service>.onrender.com/admin/` and log in with `admin` / `admin12345`
    — **change this password immediately**, it's public in this repo.
+
+**Trade-off to know**: any change you make from the live `/admin/` (new testimonials, edited
+prices, a new gallery photo, etc.) will be **lost on the next deploy**, since there's no disk
+to persist it — the site just falls back to the repo's seed snapshot again. Content edits
+committed via `seed_data.json`/`seed_media` (see below) *do* persist, since they come back
+with every deploy. If you outgrow this (want to edit content live and have it stick), add a
+paid **Starter** plan (~$7/mo) and a `disk:` block back into `render.yaml` mounted at e.g.
+`/var/data`, with a `DATA_DIR` env var pointing at it — that's the full persistent setup this
+project was originally built to support.
 
 **Updating the seed snapshot**: if you want a *future* fresh deploy (e.g. a new environment)
 to start from your current local content instead of the original seed, regenerate both from
