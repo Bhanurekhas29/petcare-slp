@@ -1,0 +1,350 @@
+[
+{
+  "model": "content.sitesettings",
+  "pk": 1,
+  "fields": {
+    "site_name": "Puff & Paws",
+    "logo": "",
+    "tagline": "Artisan Dog Grooming Studio",
+    "est_year": "2024",
+    "location_short": "LONDON",
+    "opening_hours": "TUE — SAT 09:00 - 18:00",
+    "phone_number": "+44 20 7946 0958",
+    "whatsapp_number": "442079460958",
+    "contact_email": "hello@puffandpaws.com",
+    "address": "124 Baker St, London",
+    "facebook_url": "",
+    "instagram_url": "",
+    "instagram_handle": "@puffandpaws_salon",
+    "twitter_url": "",
+    "linkedin_url": "",
+    "footer_text": "© P&P Studio"
+  }
+},
+{
+  "model": "content.herosection",
+  "pk": 1,
+  "fields": {
+    "heading": "The art of the perfect fluff.",
+    "subheading": "A sensory-first grooming experience tailored for the modern canine. Where warm towels and master scissoring meet artisanal care.",
+    "primary_button_text": "Book Appointment",
+    "primary_button_link": "#book",
+    "background_image": "",
+    "background_video": "hero/videos/grooming.mp4",
+    "is_active": true
+  }
+},
+{
+  "model": "content.treatmenttier",
+  "pk": 1,
+  "fields": {
+    "number": "01",
+    "title": "The Signature Suds",
+    "description": "Double wash, blueberry facial, and a plush towel wrap.",
+    "price_label": "STARTING FROM",
+    "price": "$65",
+    "image": "treatments/suds.jpg",
+    "button_text": "See Full Specs",
+    "button_link": "#book",
+    "order": 1,
+    "is_active": true
+  }
+},
+{
+  "model": "content.treatmenttier",
+  "pk": 2,
+  "fields": {
+    "number": "02",
+    "title": "Sculpt & Snip",
+    "description": "Bespoke hand-scissoring and precision styling for coat textures.",
+    "price_label": "STARTING FROM",
+    "price": "$95",
+    "image": "treatments/pexels-gustavo-fring-6816839.jpg",
+    "button_text": "Book Stylist",
+    "button_link": "#book",
+    "order": 2,
+    "is_active": true
+  }
+},
+{
+  "model": "content.treatmenttier",
+  "pk": 3,
+  "fields": {
+    "number": "03",
+    "title": "The Royal Spa",
+    "description": "Aromatherapy, paw soak, and therapeutic coat massage.",
+    "price_label": "STARTING FROM",
+    "price": "$140",
+    "image": "treatments/pexels-makiko-fujimoto-283680117-13062569.jpg",
+    "button_text": "Request VIP",
+    "button_link": "#book",
+    "order": 3,
+    "is_active": true
+  }
+},
+{
+  "model": "content.processstep",
+  "pk": 1,
+  "fields": {
+    "step_number": 1,
+    "title": "Initial Acclimatization.",
+    "description": "We never rush. Every session begins with a ten-minute play period to build trust and lower cortisol levels.",
+    "video": "process/videos/playingwithdog.mp4",
+    "image": "",
+    "order": 1
+  }
+},
+{
+  "model": "content.processstep",
+  "pk": 2,
+  "fields": {
+    "step_number": 2,
+    "title": "The Soft Snip.",
+    "description": "Using artisanal Japanese shears, we hand-sculpt the coat to enhance your pet’s natural silhouette and comfort.",
+    "video": "process/videos/petcare.mp4",
+    "image": "",
+    "order": 2
+  }
+},
+{
+  "model": "content.whyuspoint",
+  "pk": 1,
+  "fields": {
+    "icon": "award",
+    "title": "Certified Master Groomers",
+    "description": "Every stylist is hand-picked, insured, and trained in low-stress handling techniques.",
+    "order": 1
+  }
+},
+{
+  "model": "content.whyuspoint",
+  "pk": 2,
+  "fields": {
+    "icon": "volume-1",
+    "title": "Calm, Scent-Controlled Studio",
+    "description": "No kennel dryers, no crowded lobby. Just soft music, pheromone diffusers, and patience.",
+    "order": 2
+  }
+},
+{
+  "model": "content.whyuspoint",
+  "pk": 3,
+  "fields": {
+    "icon": "tag",
+    "title": "Transparent, Flat Pricing",
+    "description": "No hidden add-ons. You approve the plan before a single scissor is lifted.",
+    "order": 3
+  }
+},
+{
+  "model": "content.whyuspoint",
+  "pk": 4,
+  "fields": {
+    "icon": "leaf",
+    "title": "Curated Clean Ingredients",
+    "description": "We use only pH-balanced, cruelty-free formulas chosen by veterinary dermatologists.",
+    "order": 4
+  }
+},
+{
+  "model": "content.transformation",
+  "pk": 1,
+  "fields": {
+    "quote": "I barely recognized Barnaby. He looked like a show dog, but more importantly, he was so relaxed!",
+    "author_name": "Helena V.",
+    "author_detail": "GOLDEN RETRIEVER MOM",
+    "pet_name": "Barnaby",
+    "before_image": "transformations/before_grooming.jpg",
+    "after_image": "transformations/after_grooming.jpg",
+    "order": 1,
+    "is_active": true
+  }
+},
+{
+  "model": "content.teammember",
+  "pk": 1,
+  "fields": {
+    "name": "Mila Rossi",
+    "credentials": "Founder & Master Stylist",
+    "specialty": "Hand-scissored breed cuts",
+    "photo": "team/groomer-1.jpg",
+    "order": 1,
+    "is_active": true
+  }
+},
+{
+  "model": "content.teammember",
+  "pk": 2,
+  "fields": {
+    "name": "James Chen",
+    "credentials": "Senior Groomer",
+    "specialty": "Anxious & rescue dogs",
+    "photo": "team/groomer-2.jpg",
+    "order": 2,
+    "is_active": true
+  }
+},
+{
+  "model": "content.teammember",
+  "pk": 3,
+  "fields": {
+    "name": "Sofia Patel",
+    "credentials": "Spa & Coat Specialist",
+    "specialty": "Skin therapy & de-shedding",
+    "photo": "team/groomer-3.jpg",
+    "order": 3,
+    "is_active": true
+  }
+},
+{
+  "model": "content.product",
+  "pk": 1,
+  "fields": {
+    "name": "Soothing Oatmeal Shampoo",
+    "ingredient_line": "Colloidal oatmeal + lavender",
+    "description": "Calms itchy skin and leaves a soft, plush coat.",
+    "image": "products/product-1.jpg",
+    "order": 1,
+    "is_active": true
+  }
+},
+{
+  "model": "content.product",
+  "pk": 2,
+  "fields": {
+    "name": "Paw Rescue Balm",
+    "ingredient_line": "Shea butter + beeswax",
+    "description": "Heals cracked pads without a greasy residue.",
+    "image": "products/product-2.jpg",
+    "order": 2,
+    "is_active": true
+  }
+},
+{
+  "model": "content.product",
+  "pk": 3,
+  "fields": {
+    "name": "Silk Coat Conditioner",
+    "ingredient_line": "Argan oil + hydrolyzed silk",
+    "description": "Detangles long coats and restores natural shine.",
+    "image": "products/product-3.jpg",
+    "order": 3,
+    "is_active": true
+  }
+},
+{
+  "model": "content.testimonial",
+  "pk": 1,
+  "fields": {
+    "quote": "Mila transformed our matted rescue into a cloud. He fell asleep during the blow-dry.",
+    "pet_name": "Barnaby",
+    "author_name": "Helena V.",
+    "author_detail": "",
+    "author_photo": "",
+    "rating": 5,
+    "order": 1,
+    "is_active": true
+  }
+},
+{
+  "model": "content.testimonial",
+  "pk": 2,
+  "fields": {
+    "quote": "The calmest grooming experience Biscuit has ever had. No shaking, no hiding.",
+    "pet_name": "Biscuit",
+    "author_name": "Tom & Priya",
+    "author_detail": "",
+    "author_photo": "",
+    "rating": 5,
+    "order": 2,
+    "is_active": true
+  }
+},
+{
+  "model": "content.testimonial",
+  "pk": 3,
+  "fields": {
+    "quote": "Finally, a studio that listens. They adjusted everything for Luna’s sensitive skin.",
+    "pet_name": "Luna",
+    "author_name": "Grace M.",
+    "author_detail": "",
+    "author_photo": "",
+    "rating": 5,
+    "order": 3,
+    "is_active": true
+  }
+},
+{
+  "model": "content.galleryimage",
+  "pk": 1,
+  "fields": {
+    "image": "gallery/pexels-goochie-poochie-19145894.jpg",
+    "caption": "Studio life",
+    "order": 1,
+    "is_active": true
+  }
+},
+{
+  "model": "content.galleryimage",
+  "pk": 2,
+  "fields": {
+    "image": "gallery/pexels-artem-korsakov-132129914-12283472.jpg",
+    "caption": "Fresh cut",
+    "order": 2,
+    "is_active": true
+  }
+},
+{
+  "model": "content.galleryimage",
+  "pk": 3,
+  "fields": {
+    "image": "gallery/pexels-makiko-fujimoto-283680117-13062569.jpg",
+    "caption": "Spa day",
+    "order": 3,
+    "is_active": true
+  }
+},
+{
+  "model": "content.galleryimage",
+  "pk": 4,
+  "fields": {
+    "image": "gallery/step-1.jpg",
+    "caption": "Happy client",
+    "order": 4,
+    "is_active": true
+  }
+},
+{
+  "model": "content.faqitem",
+  "pk": 1,
+  "fields": {
+    "question": "How long does a session typically last?",
+    "answer": "Most sessions run 60-90 minutes depending on coat length and temperament. We never rush a nervous pup.",
+    "order": 1,
+    "is_active": true
+  }
+},
+{
+  "model": "content.faqitem",
+  "pk": 2,
+  "fields": {
+    "question": "Do you offer mobile services?",
+    "answer": "Not yet — all treatments happen in our scent-controlled Baker St studio for the calmest experience.",
+    "order": 2,
+    "is_active": true
+  }
+},
+{
+  "model": "content.ctasection",
+  "pk": 1,
+  "fields": {
+    "heading": "Ready for the fluff?",
+    "subheading": "",
+    "button_text": "Book Online",
+    "button_link": "#book",
+    "secondary_button_text": "Call Studio",
+    "secondary_button_link": "#",
+    "is_active": true
+  }
+}
+]

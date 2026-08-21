@@ -1,0 +1,8 @@
+django
+djangorestframework
+django-jazzmin
+django-cors-headers
+whitenoise
+gunicorn
+python-decouple
+pillow
