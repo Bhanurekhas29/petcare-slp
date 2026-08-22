@@ -4,7 +4,7 @@ export default function Transformation({ transformation }) {
   if (!transformation) return null;
 
   return (
-    <section className="py-6 md:py-8 bg-surface/40 overflow-hidden">
+    <section className="py-6 md:py-8 bg-surface/15 overflow-hidden">
       <div className="container-px mx-auto max-w-4xl text-center mb-8">
         <Reveal>
           <h2 className="text-3xl md:text-5xl font-display italic text-foreground">Transformative Care.</h2>

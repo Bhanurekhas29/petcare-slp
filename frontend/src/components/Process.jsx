@@ -21,14 +21,14 @@ export default function Process({ steps }) {
                   whileHover={{ rotate: i % 2 === 0 ? -2 : 2 }}
                   viewport={{ once: true, amount: 0.4 }}
                   transition={{ duration: 0.8, ease: 'easeOut' }}
-                  className="aspect-video rounded-2xl overflow-hidden bg-ink/90 shadow-soft"
+                  className="aspect-video rounded-2xl overflow-hidden bg-black/5 shadow-soft"
                 >
                   {step.video ? (
                     <video src={step.video} autoPlay muted loop playsInline className="w-full h-full object-cover" />
                   ) : step.image ? (
                     <img src={step.image} alt={step.title} className="w-full h-full object-cover" />
                   ) : (
-                    <div className="w-full h-full flex items-center justify-center text-cream/40 text-sm">
+                    <div className="w-full h-full flex items-center justify-center text-foreground/40 text-sm">
                       Add a process video or image from the admin
                     </div>
                   )}

@@ -66,7 +66,7 @@ class TreatmentTier(models.Model):
     title = models.CharField(max_length=100)
     description = models.TextField(blank=True)
     price_label = models.CharField(max_length=50, default='STARTING FROM')
-    price = models.CharField(max_length=30, help_text='e.g. $65')
+    price = models.CharField(max_length=30, help_text='e.g. ₹65')
     image = models.ImageField(upload_to='treatments/', blank=True, null=True, help_text='Revealed on hover')
     button_text = models.CharField(max_length=50, default='Book Now')
     button_link = models.CharField(max_length=200, default='#book')

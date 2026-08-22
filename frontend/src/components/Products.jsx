@@ -8,7 +8,7 @@ export default function Products({ products }) {
     <section id="products" className="py-6 md:py-8 bg-brand-navy">
       <div className="container-px mx-auto max-w-6xl">
         <Reveal className="text-center max-w-xl mx-auto mb-16">
-          <p className="text-xs font-semibold tracking-[0.25em] uppercase text-brand-yellow">In-Salon &amp; Retail</p>
+          <p className="text-xs font-semibold tracking-[0.25em] uppercase text-cream">In-Salon &amp; Retail</p>
           <h2 className="mt-3 text-4xl md:text-5xl font-display italic text-cream">Curated Products.</h2>
           <p className="mt-4 text-cream/70">
             Every formula is chosen for gentle efficacy — no sulfates, no synthetic dyes.
@@ -32,7 +32,7 @@ export default function Products({ products }) {
                 </div>
                 <h3 className="mt-5 font-display text-lg text-cream">{product.name}</h3>
                 {product.ingredient_line && (
-                  <p className="mt-1 text-xs font-semibold tracking-widest uppercase text-brand-yellow">
+                  <p className="mt-1 text-xs font-semibold tracking-widest uppercase text-cream">
                     {product.ingredient_line}
                   </p>
                 )}

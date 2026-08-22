@@ -6,23 +6,23 @@
   --color-card: #FFFFFF;
   --color-card-foreground: #000000;
 
-  --color-primary: #0D0B61;
-  --color-primary-deep: #08063F;
-  --color-primary-foreground: #FFC81E;
+  --color-primary: #C62828;
+  --color-primary-deep: #A11F1F;
+  --color-primary-foreground: #FFFFFF;
 
-  --color-surface: #FFC81E;
-  --color-subtle: #0D0B61;
-  --color-secondary: #FFC81E;
-  --color-secondary-foreground: #0D0B61;
+  --color-surface: #D98C86;
+  --color-subtle: #C62828;
+  --color-secondary: #D98C86;
+  --color-secondary-foreground: #C62828;
 
-  --color-ink: #0D0B61;
+  --color-ink: #C62828;
   --color-cream: #FFFFFF;
 
-  --color-brand-navy: #0D0B61;
-  --color-brand-yellow: #FFC81E;
+  --color-brand-navy: #C62828;
+  --color-brand-yellow: #D98C86;
 
-  --color-muted: rgb(13 11 97 / .08);
-  --color-muted-foreground: #0D0B61;
+  --color-muted: rgb(198 40 40 / .08);
+  --color-muted-foreground: #000000;
 
   --color-border: rgb(0 0 0 / .1);
   --color-input: rgb(0 0 0 / .12);
@@ -34,8 +34,8 @@
 }
 
 :root {
-  --shadow-float: 0 24px 60px -24px rgb(13 11 97 / .35);
-  --shadow-soft: 0 12px 30px -18px rgb(13 11 97 / .4);
+  --shadow-float: 0 24px 60px -24px rgb(198 40 40 / .35);
+  --shadow-soft: 0 12px 30px -18px rgb(198 40 40 / .4);
 }
 
 @layer base {

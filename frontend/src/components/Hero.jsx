@@ -31,7 +31,7 @@ export default function Hero({ hero, siteSettings }) {
         ) : (
           <div className="w-full h-full bg-gradient-to-b from-surface to-ink" />
         )}
-        <div className="absolute inset-0 bg-gradient-to-t from-ink/60 via-ink/25 to-transparent" />
+        <div className="absolute inset-0 bg-gradient-to-t from-ink/45 via-ink/15 to-transparent" />
       </div>
 
       <div className="container-px relative text-left pb-24 pt-32 max-w-xl">
@@ -41,7 +41,7 @@ export default function Hero({ hero, siteSettings }) {
               initial={{ opacity: 0, y: 12 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.6 }}
-              className="text-[11px] font-semibold tracking-[0.4em] uppercase text-brand-yellow"
+              className="text-[11px] font-semibold tracking-[0.4em] uppercase text-cream"
             >
               {eyebrow}
             </motion.p>
@@ -72,7 +72,7 @@ export default function Hero({ hero, siteSettings }) {
             >
               <a
                 href={hero.primary_button_link || '#book'}
-                className="inline-block px-8 py-3.5 rounded-full bg-brand-navy text-brand-yellow text-sm font-semibold tracking-wide border-2 border-brand-yellow shadow-float hover:bg-brand-navy/90 hover:scale-105 transition-all duration-200"
+                className="inline-block px-8 py-3.5 rounded-full bg-brand-navy text-cream text-sm font-semibold tracking-wide border-2 border-brand-yellow shadow-float hover:bg-brand-navy/90 hover:scale-105 transition-all duration-200"
               >
                 {hero.primary_button_text}
               </a>

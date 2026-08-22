@@ -11,7 +11,7 @@ export default function Footer({ siteSettings }) {
   ].filter((s) => s.url);
 
   return (
-    <footer className="bg-ink text-cream/70 py-14">
+    <footer className="bg-ink text-white py-14">
       <div className="container-px mx-auto max-w-6xl">
         <div className="flex flex-col md:flex-row items-center justify-between gap-6 pb-8 border-b border-cream/10">
           <a
@@ -37,7 +37,7 @@ export default function Footer({ siteSettings }) {
           )}
         </div>
 
-        <div className="pt-8 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs tracking-widest uppercase text-cream/50">
+        <div className="pt-8 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs tracking-widest uppercase text-white">
           <span>{siteSettings.address}</span>
           <span>{siteSettings.opening_hours}</span>
           <span>{siteSettings.instagram_handle}</span>

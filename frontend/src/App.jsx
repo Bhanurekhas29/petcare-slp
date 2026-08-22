@@ -51,7 +51,7 @@ export default function App() {
         <Gallery images={data.gallery} />
         <FAQ faqs={data.faqs} />
         <CTA cta={data.cta} siteSettings={data.site_settings} />
-        <Contact />
+        <Contact siteSettings={data.site_settings} />
       </main>
       <Footer siteSettings={data.site_settings} />
     </div>

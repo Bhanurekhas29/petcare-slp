@@ -50,7 +50,7 @@ export default function Header({ siteSettings }) {
         <div className="hidden md:flex items-center gap-3">
           <a
             href="#book"
-            className="px-5 py-2.5 rounded-full bg-brand-yellow text-brand-navy text-sm font-semibold hover:bg-brand-yellow/90 hover:scale-105 transition-all duration-200 shadow-soft"
+            className="px-5 py-2.5 rounded-full bg-brand-yellow text-white text-sm font-semibold hover:bg-brand-yellow/90 hover:scale-105 transition-all duration-200 shadow-soft"
           >
             Book Appointment
           </a>
@@ -80,7 +80,7 @@ export default function Header({ siteSettings }) {
           <a
             href="#book"
             onClick={() => setMenuOpen(false)}
-            className="px-5 py-2.5 rounded-full bg-brand-yellow text-brand-navy text-sm font-semibold text-center"
+            className="px-5 py-2.5 rounded-full bg-brand-yellow text-white text-sm font-semibold text-center"
           >
             Book Appointment
           </a>

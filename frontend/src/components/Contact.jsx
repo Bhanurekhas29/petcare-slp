@@ -5,7 +5,7 @@ import { submitContactMessage } from '../api/client';
 
 const initialForm = { name: '', email: '', phone: '', message: '' };
 
-export default function Contact() {
+export default function Contact({ siteSettings }) {
   const [form, setForm] = useState(initialForm);
   const [status, setStatus] = useState('idle');
 
@@ -25,6 +25,10 @@ export default function Contact() {
     }
   };
 
+  const mapSrc = `https://www.google.com/maps?q=${encodeURIComponent(
+    siteSettings?.address || 'London'
+  )}&output=embed`;
+
   return (
     <section id="book" className="py-6 md:py-8 bg-background">
       <div className="container-px mx-auto max-w-xl text-center">
@@ -33,9 +37,11 @@ export default function Contact() {
           <h2 className="mt-3 text-3xl md:text-4xl font-display italic text-foreground">Request an appointment</h2>
           <p className="mt-3 text-muted-foreground">Tell us about your pup and we'll confirm a slot shortly.</p>
         </Reveal>
+      </div>
 
+      <div className="container-px mx-auto max-w-5xl mt-10 grid md:grid-cols-2 gap-8 items-start">
         <Reveal delay={0.1}>
-          <form onSubmit={handleSubmit} className="mt-10 bg-card p-8 rounded-2xl shadow-soft border border-border space-y-4 text-left">
+          <form onSubmit={handleSubmit} className="bg-card p-8 rounded-2xl shadow-soft border border-border space-y-4 text-left">
             <input
               required
               name="name"
@@ -89,6 +95,19 @@ export default function Contact() {
               <p className="text-sm font-semibold text-black text-center">Something went wrong. Please try again.</p>
             )}
           </form>
+        </Reveal>
+
+        <Reveal delay={0.2}>
+          <div className="h-full min-h-[420px] rounded-2xl overflow-hidden shadow-soft border border-border">
+            <iframe
+              title="Studio location map"
+              src={mapSrc}
+              className="w-full h-full min-h-[420px]"
+              style={{ border: 0 }}
+              loading="lazy"
+              referrerPolicy="no-referrer-when-downgrade"
+            />
+          </div>
         </Reveal>
       </div>
     </section>

@@ -43,9 +43,9 @@ class Command(BaseCommand):
 
         if not TreatmentTier.objects.exists():
             TreatmentTier.objects.bulk_create([
-                TreatmentTier(number='01', title='The Signature Suds', description='Double wash, blueberry facial, and a plush towel wrap.', price='$65', button_text='See Full Specs', order=1),
-                TreatmentTier(number='02', title='Sculpt & Snip', description='Bespoke hand-scissoring and precision styling for coat textures.', price='$95', button_text='Book Stylist', order=2),
-                TreatmentTier(number='03', title='The Royal Spa', description='Aromatherapy, paw soak, and therapeutic coat massage.', price='$140', button_text='Request VIP', order=3),
+                TreatmentTier(number='01', title='The Signature Suds', description='Double wash, blueberry facial, and a plush towel wrap.', price='₹65', button_text='See Full Specs', order=1),
+                TreatmentTier(number='02', title='Sculpt & Snip', description='Bespoke hand-scissoring and precision styling for coat textures.', price='₹95', button_text='Book Stylist', order=2),
+                TreatmentTier(number='03', title='The Royal Spa', description='Aromatherapy, paw soak, and therapeutic coat massage.', price='₹140', button_text='Request VIP', order=3),
             ])
 
         if not ProcessStep.objects.exists():
