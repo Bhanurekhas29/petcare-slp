@@ -5,10 +5,10 @@ export default function Process({ steps }) {
   if (!steps?.length) return null;
 
   return (
-    <section id="process" className="py-6 md:py-8 bg-surface/40">
+    <section id="process" className="py-6 md:py-8 bg-background">
       <div className="container-px mx-auto max-w-5xl">
         <Reveal className="text-center mb-16">
-          <p className="eyebrow">Methodology</p>
+          <p className="text-sm sm:text-base font-semibold tracking-[0.25em] uppercase text-primary">Methodology</p>
         </Reveal>
 
         <div className="space-y-6 md:space-y-8">
@@ -34,7 +34,7 @@ export default function Process({ steps }) {
                   )}
                 </motion.div>
                 <div>
-                  <span className="eyebrow">STEP {String(step.step_number).padStart(2, '0')}</span>
+                  <span className="text-sm sm:text-base font-semibold tracking-[0.25em] uppercase text-primary">STEP {String(step.step_number).padStart(2, '0')}</span>
                   <h3 className="mt-3 font-display text-3xl md:text-4xl text-foreground">{step.title}</h3>
                   <p className="mt-4 text-muted-foreground leading-relaxed">{step.description}</p>
                 </div>

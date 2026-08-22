@@ -4,7 +4,7 @@ export default function Gallery({ images }) {
   if (!images?.length) return null;
 
   return (
-    <section id="gallery" className="py-6 md:py-8 bg-surface/40">
+    <section id="gallery" className="py-6 md:py-8 bg-background">
       <div className="container-px mx-auto max-w-6xl">
         <Reveal className="text-center mb-8">
           <h2 className="text-4xl md:text-5xl font-display italic text-foreground">Gallery.</h2>

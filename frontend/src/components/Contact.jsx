@@ -86,7 +86,7 @@ export default function Contact() {
               )}
             </button>
             {status === 'error' && (
-              <p className="text-sm text-red-500 text-center">Something went wrong. Please try again.</p>
+              <p className="text-sm font-semibold text-black text-center">Something went wrong. Please try again.</p>
             )}
           </form>
         </Reveal>

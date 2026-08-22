@@ -1,28 +1,31 @@
 @import "tailwindcss";
 
 @theme {
-  --color-background: oklch(97.2% .018 90);
-  --color-foreground: oklch(24.5% .013 70);
-  --color-card: oklch(100% 0 0);
-  --color-card-foreground: oklch(24.5% .013 70);
+  --color-background: #FFFFFF;
+  --color-foreground: #000000;
+  --color-card: #FFFFFF;
+  --color-card-foreground: #000000;
 
-  --color-primary: oklch(63.5% .132 42);
-  --color-primary-deep: oklch(50% .12 40);
-  --color-primary-foreground: oklch(98.5% .008 90);
+  --color-primary: #0D0B61;
+  --color-primary-deep: #08063F;
+  --color-primary-foreground: #FFC81E;
 
-  --color-surface: oklch(91.2% .016 84);
-  --color-subtle: oklch(70% .012 78);
-  --color-secondary: oklch(93.5% .014 85);
-  --color-secondary-foreground: oklch(24.5% .013 70);
+  --color-surface: #FFC81E;
+  --color-subtle: #0D0B61;
+  --color-secondary: #FFC81E;
+  --color-secondary-foreground: #0D0B61;
 
-  --color-ink: oklch(24.5% .013 70);
-  --color-cream: oklch(97.2% .018 90);
+  --color-ink: #0D0B61;
+  --color-cream: #FFFFFF;
 
-  --color-muted: oklch(93.5% .014 85);
-  --color-muted-foreground: oklch(53% .013 72);
+  --color-brand-navy: #0D0B61;
+  --color-brand-yellow: #FFC81E;
 
-  --color-border: oklch(24.5% .013 70 / .1);
-  --color-input: oklch(24.5% .013 70 / .12);
+  --color-muted: rgb(13 11 97 / .08);
+  --color-muted-foreground: #0D0B61;
+
+  --color-border: rgb(0 0 0 / .1);
+  --color-input: rgb(0 0 0 / .12);
 
   --font-display: "Playfair Display", ui-serif, Georgia, serif;
   --font-body: "Inter", ui-sans-serif, system-ui, sans-serif;
@@ -31,8 +34,8 @@
 }
 
 :root {
-  --shadow-float: 0 24px 60px -24px oklch(24.5% .013 70 / .35);
-  --shadow-soft: 0 12px 30px -18px oklch(24.5% .013 70 / .4);
+  --shadow-float: 0 24px 60px -24px rgb(13 11 97 / .35);
+  --shadow-soft: 0 12px 30px -18px rgb(13 11 97 / .4);
 }
 
 @layer base {

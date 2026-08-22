@@ -22,18 +22,16 @@ export default function Header({ siteSettings }) {
 
   return (
     <header
-      className={`fixed top-0 inset-x-0 z-50 transition-all duration-300 ${
-        scrolled ? 'bg-background/90 backdrop-blur-md shadow-sm py-3' : 'bg-transparent py-5'
+      className={`fixed top-0 inset-x-0 z-50 transition-all duration-300 bg-brand-navy ${
+        scrolled ? 'shadow-sm py-3' : 'py-5'
       }`}
     >
       <div className="container-px mx-auto flex items-center justify-between max-w-7xl">
         <a
           href="#home"
-          className={`font-display italic text-xl font-semibold transition-colors duration-300 ${
-            scrolled ? 'text-ink' : 'text-cream'
-          }`}
+          className="font-display italic text-xl font-semibold transition-colors duration-300 border-2 border-white rounded-full px-4 py-1 text-white"
         >
-          {siteSettings?.site_name || 'Puff & Paws'}.
+          {siteSettings?.site_name || 'Puff & Paws'}
         </a>
 
         <nav className="hidden md:flex items-center gap-8">
@@ -41,12 +39,10 @@ export default function Header({ siteSettings }) {
             <a
               key={link.href}
               href={link.href}
-              className={`text-xs font-semibold tracking-widest uppercase transition-colors duration-300 relative group ${
-                scrolled ? 'text-foreground/70 hover:text-primary' : 'text-cream/85 hover:text-cream'
-              }`}
+              className="text-sm md:text-base font-semibold tracking-widest uppercase transition-colors duration-300 relative group text-white hover:text-white/70"
             >
               {link.label}
-              <span className="absolute -bottom-1 left-0 w-0 h-0.5 bg-primary transition-all duration-300 group-hover:w-full" />
+              <span className="absolute -bottom-1 left-0 w-0 h-0.5 bg-white transition-all duration-300 group-hover:w-full" />
             </a>
           ))}
         </nav>
@@ -54,14 +50,14 @@ export default function Header({ siteSettings }) {
         <div className="hidden md:flex items-center gap-3">
           <a
             href="#book"
-            className="px-5 py-2.5 rounded-full bg-primary text-primary-foreground text-sm font-semibold hover:bg-primary-deep hover:scale-105 transition-all duration-200 shadow-soft"
+            className="px-5 py-2.5 rounded-full bg-brand-yellow text-brand-navy text-sm font-semibold hover:bg-brand-yellow/90 hover:scale-105 transition-all duration-200 shadow-soft"
           >
             Book Appointment
           </a>
         </div>
 
         <button
-          className={`md:hidden p-2 transition-colors duration-300 ${scrolled ? 'text-foreground' : 'text-cream'}`}
+          className="md:hidden p-2 transition-colors duration-300 text-white"
           onClick={() => setMenuOpen((o) => !o)}
           aria-label="Toggle menu"
         >
@@ -70,13 +66,13 @@ export default function Header({ siteSettings }) {
       </div>
 
       {menuOpen && (
-        <div className="md:hidden bg-card shadow-lg mt-2 py-4 px-5 flex flex-col gap-4">
+        <div className="md:hidden bg-brand-navy shadow-lg mt-2 py-4 px-5 flex flex-col gap-4">
           {NAV_LINKS.map((link) => (
             <a
               key={link.href}
               href={link.href}
               onClick={() => setMenuOpen(false)}
-              className="text-foreground/80 font-medium text-sm uppercase tracking-widest"
+              className="text-white font-medium text-sm uppercase tracking-widest"
             >
               {link.label}
             </a>
@@ -84,7 +80,7 @@ export default function Header({ siteSettings }) {
           <a
             href="#book"
             onClick={() => setMenuOpen(false)}
-            className="px-5 py-2.5 rounded-full bg-primary text-primary-foreground text-sm font-semibold text-center"
+            className="px-5 py-2.5 rounded-full bg-brand-yellow text-brand-navy text-sm font-semibold text-center"
           >
             Book Appointment
           </a>

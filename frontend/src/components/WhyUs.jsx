@@ -5,11 +5,11 @@ export default function WhyUs({ points, siteSettings }) {
   if (!points?.length) return null;
 
   return (
-    <section id="why-us" className="py-6 md:py-8 bg-background">
+    <section id="why-us" className="py-6 md:py-8 bg-brand-navy">
       <div className="container-px mx-auto max-w-6xl">
         <Reveal className="text-center max-w-2xl mx-auto mb-6">
-          <p className="eyebrow">The Difference</p>
-          <h2 className="mt-3 text-4xl md:text-5xl font-display italic text-foreground">
+          <p className="text-xs font-semibold tracking-[0.25em] uppercase text-brand-yellow">The Difference</p>
+          <h2 className="mt-3 text-4xl md:text-5xl font-display italic text-cream">
             Why {siteSettings?.site_name || 'Puff & Paws'}?
           </h2>
         </Reveal>

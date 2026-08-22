@@ -4,7 +4,7 @@ export default function Treatments({ treatments }) {
   if (!treatments?.length) return null;
 
   return (
-    <section id="services" className="py-6 md:py-8 bg-background">
+    <section id="services" className="py-6 md:py-8 bg-surface/40">
       <div className="container-px mx-auto max-w-6xl">
         <Reveal className="text-center max-w-2xl mx-auto mb-6">
           <h2 className="text-4xl md:text-5xl font-display italic text-foreground">Tailored Treatments.</h2>
@@ -18,25 +18,24 @@ export default function Treatments({ treatments }) {
               <div className="group h-96 [perspective:1500px]">
                 <div className="relative h-full w-full duration-700 ease-out [transform-style:preserve-3d] group-hover:[transform:rotateY(180deg)]">
                   {/* front face */}
-                  <div className="absolute inset-0 [backface-visibility:hidden] rounded-2xl overflow-hidden bg-ink text-cream shadow-soft">
+                  <div className="absolute inset-0 [backface-visibility:hidden] rounded-2xl overflow-hidden bg-surface/40 text-brand-navy shadow-soft">
                     {tier.image ? (
                       <img
                         src={tier.image}
                         alt={tier.title}
-                        className="absolute inset-0 w-full h-full object-cover opacity-50"
+                        className="absolute inset-0 w-full h-full object-cover"
                       />
                     ) : (
-                      <div className="absolute inset-0 bg-gradient-to-br from-surface/30 to-ink" />
+                      <div className="absolute inset-0 bg-surface/40" />
                     )}
-                    <div className="absolute inset-0 bg-gradient-to-t from-ink via-ink/50 to-ink/10" />
 
                     <div className="relative h-full flex flex-col justify-between p-8">
-                      <span className="font-display text-sm text-cream/50">{tier.number}</span>
+                      <span className="font-display text-sm text-cream drop-shadow-[0_1px_4px_rgba(0,0,0,0.8)]">{tier.number}</span>
                       <div>
-                        <h3 className="font-display text-2xl text-cream">{tier.title}</h3>
+                        <h3 className="font-display text-2xl text-cream drop-shadow-[0_1px_4px_rgba(0,0,0,0.8)]">{tier.title}</h3>
                         <div className="mt-4">
-                          <div className="text-[10px] tracking-widest uppercase text-cream/50">{tier.price_label}</div>
-                          <div className="font-display text-3xl text-cream">{tier.price}</div>
+                          <div className="text-[10px] tracking-widest uppercase text-cream drop-shadow-[0_1px_4px_rgba(0,0,0,0.8)]">{tier.price_label}</div>
+                          <div className="font-display text-3xl text-cream drop-shadow-[0_1px_4px_rgba(0,0,0,0.8)]">{tier.price}</div>
                         </div>
                       </div>
                     </div>

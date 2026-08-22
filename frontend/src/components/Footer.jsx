@@ -14,8 +14,11 @@ export default function Footer({ siteSettings }) {
     <footer className="bg-ink text-cream/70 py-14">
       <div className="container-px mx-auto max-w-6xl">
         <div className="flex flex-col md:flex-row items-center justify-between gap-6 pb-8 border-b border-cream/10">
-          <a href="#home" className="font-display italic text-2xl text-cream">
-            {siteSettings.site_name}.
+          <a
+            href="#home"
+            className="font-display italic text-xl font-semibold border-2 border-white rounded-full px-4 py-1 text-white"
+          >
+            {siteSettings.site_name || 'Puff & Paws'}
           </a>
           {socials.length > 0 && (
             <div className="flex gap-3">

@@ -12,7 +12,7 @@ export default function CTA({ cta, siteSettings }) {
           <div className="mt-10 flex flex-wrap items-center justify-center gap-4">
             <a
               href={cta.button_link || '#book'}
-              className="inline-block px-8 py-3.5 rounded-full bg-primary text-primary-foreground font-semibold hover:scale-105 hover:shadow-float transition-all duration-200"
+              className="inline-block px-8 py-3.5 rounded-full bg-surface/40 text-brand-navy font-semibold hover:bg-surface/60 hover:scale-105 hover:shadow-float transition-all duration-200"
             >
               {cta.button_text}
             </a>
