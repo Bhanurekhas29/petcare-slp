@@ -1,0 +1,308 @@
+[
+{
+  "model": "website.sitesettings",
+  "pk": 1,
+  "fields": {
+    "site_name": "CoolBreeze",
+    "site_tagline": "AC Services",
+    "logo": "",
+    "footer_about": "Fast, reliable, affordable AC installation, repair, and maintenance — trusted by 10,000+ homes.",
+    "phone": "+91 98765 43210",
+    "whatsapp_number": "919876543210",
+    "email": "support@coolbreeze.example",
+    "address": "123 MG Road, Bengaluru",
+    "working_hours": "Mon - Sun: 8:00 AM - 9:00 PM",
+    "facebook_url": "",
+    "instagram_url": ""
+  }
+},
+{
+  "model": "website.herosection",
+  "pk": 1,
+  "fields": {
+    "heading": "CoolBreeze AC Services.",
+    "subheading": "Fast. Reliable. Affordable.",
+    "background_image": "hero/tealbgac.png",
+    "button_text": "Get a Free Quote",
+    "button_link": "#contact",
+    "is_active": true
+  }
+},
+{
+  "model": "website.service",
+  "pk": 1,
+  "fields": {
+    "title": "Diagnostic & Repair",
+    "description": "Technician-run diagnostics pinpoint the issue fast, so you get an honest fix, not a guess.",
+    "illustration": "diagnostic",
+    "image": "services/repair2.png",
+    "link_text": "Learn More",
+    "order": 0,
+    "is_active": true
+  }
+},
+{
+  "model": "website.service",
+  "pk": 2,
+  "fields": {
+    "title": "Preventative Maintenance",
+    "description": "Scheduled tune-ups catch small issues early and keep your system running efficiently all year.",
+    "illustration": "maintenance",
+    "image": "services/filtercheck.png",
+    "link_text": "Learn More",
+    "order": 1,
+    "is_active": true
+  }
+},
+{
+  "model": "website.service",
+  "pk": 3,
+  "fields": {
+    "title": "System Installation",
+    "description": "Certified installs for split, window, and central systems — sized right the first time.",
+    "illustration": "installation",
+    "image": "services/outdoorunit.png",
+    "link_text": "Learn More",
+    "order": 2,
+    "is_active": true
+  }
+},
+{
+  "model": "website.whychooseusitem",
+  "pk": 1,
+  "fields": {
+    "title": "Certified Technicians",
+    "description": "Every technician is licensed, background-checked, and factory-trained.",
+    "icon": "certified",
+    "order": 0,
+    "is_active": true
+  }
+},
+{
+  "model": "website.whychooseusitem",
+  "pk": 2,
+  "fields": {
+    "title": "24/7 Emergency Support",
+    "description": "AC down at midnight? Our emergency line is staffed around the clock.",
+    "icon": "support",
+    "order": 1,
+    "is_active": true
+  }
+},
+{
+  "model": "website.whychooseusitem",
+  "pk": 3,
+  "fields": {
+    "title": "Upfront Pricing",
+    "description": "You approve a flat quote before we start — no surprise charges after.",
+    "icon": "pricing",
+    "order": 2,
+    "is_active": true
+  }
+},
+{
+  "model": "website.whychooseusitem",
+  "pk": 4,
+  "fields": {
+    "title": "90-Day Warranty",
+    "description": "Every repair and install is backed by our workmanship guarantee.",
+    "icon": "warranty",
+    "order": 3,
+    "is_active": true
+  }
+},
+{
+  "model": "website.whychooseusitem",
+  "pk": 5,
+  "fields": {
+    "title": "Dedicated Local Team",
+    "description": "The same crew who quotes the job is the crew who shows up to do it.",
+    "icon": "team",
+    "order": 4,
+    "is_active": true
+  }
+},
+{
+  "model": "website.whychooseusitem",
+  "pk": 6,
+  "fields": {
+    "title": "Same-Day Service",
+    "description": "Most calls booked before noon get a technician out the same day.",
+    "icon": "speed",
+    "order": 5,
+    "is_active": true
+  }
+},
+{
+  "model": "website.processstep",
+  "pk": 1,
+  "fields": {
+    "step_number": 1,
+    "title": "Customer Books",
+    "description": "Schedule online or by phone in under two minutes.",
+    "icon": "book",
+    "order": 1,
+    "is_active": true
+  }
+},
+{
+  "model": "website.processstep",
+  "pk": 2,
+  "fields": {
+    "step_number": 2,
+    "title": "Technician Arrives",
+    "description": "We text a live ETA and show up on time, in uniform.",
+    "icon": "arrive",
+    "order": 2,
+    "is_active": true
+  }
+},
+{
+  "model": "website.processstep",
+  "pk": 3,
+  "fields": {
+    "step_number": 3,
+    "title": "Diagnostics",
+    "description": "A full system check pinpoints the issue before work begins.",
+    "icon": "diagnose",
+    "order": 3,
+    "is_active": true
+  }
+},
+{
+  "model": "website.processstep",
+  "pk": 4,
+  "fields": {
+    "step_number": 4,
+    "title": "Job Completed",
+    "description": "You inspect the work and approve before we call it done.",
+    "icon": "complete",
+    "order": 4,
+    "is_active": true
+  }
+},
+{
+  "model": "website.maintenanceplan",
+  "pk": 1,
+  "fields": {
+    "name": "Basic",
+    "description": "For one AC unit, once a year.",
+    "price": "99.00",
+    "period": "/ year",
+    "features": "1 annual tune-up\nPriority scheduling\n10% off repairs",
+    "is_featured": false,
+    "button_text": "Choose Plan",
+    "order": 0,
+    "is_active": true
+  }
+},
+{
+  "model": "website.maintenanceplan",
+  "pk": 2,
+  "fields": {
+    "name": "Standard",
+    "description": "For one AC unit, twice a year.",
+    "price": "199.00",
+    "period": "/ year",
+    "features": "2 seasonal tune-ups\nPriority scheduling\n15% off repairs\nNo overtime fees",
+    "is_featured": true,
+    "button_text": "Choose Plan",
+    "order": 1,
+    "is_active": true
+  }
+},
+{
+  "model": "website.maintenanceplan",
+  "pk": 3,
+  "fields": {
+    "name": "Premium",
+    "description": "For up to 3 AC units, all year.",
+    "price": "390.00",
+    "period": "/ year",
+    "features": "2 tune-ups per unit\nSame-day priority\n20% off repairs & parts\nFree filter replacements",
+    "is_featured": false,
+    "button_text": "Choose Plan",
+    "order": 2,
+    "is_active": true
+  }
+},
+{
+  "model": "website.testimonial",
+  "pk": 1,
+  "fields": {
+    "customer_name": "Priya Sharma",
+    "customer_photo": "",
+    "rating": 5,
+    "review": "Technician was on time, explained exactly what was wrong, and had my AC running cold again in under an hour.",
+    "location": "Mumbai",
+    "order": 0,
+    "is_active": true
+  }
+},
+{
+  "model": "website.testimonial",
+  "pk": 2,
+  "fields": {
+    "customer_name": "Ramesh Kumar",
+    "customer_photo": "",
+    "rating": 5,
+    "review": "Upfront quote, no surprise fees, and the maintenance plan already paid for itself after one repair.",
+    "location": "Bengaluru",
+    "order": 1,
+    "is_active": true
+  }
+},
+{
+  "model": "website.testimonial",
+  "pk": 3,
+  "fields": {
+    "customer_name": "Arjun Nair",
+    "customer_photo": "",
+    "rating": 5,
+    "review": "Called about a rattling outdoor unit, they had someone here the same afternoon. Quiet as new now.",
+    "location": "Chennai",
+    "order": 2,
+    "is_active": true
+  }
+},
+{
+  "model": "website.faqitem",
+  "pk": 1,
+  "fields": {
+    "question": "How quickly can a technician reach me?",
+    "answer": "In most service areas, we offer same-day service within 2-4 hours of booking.",
+    "order": 0,
+    "is_active": true
+  }
+},
+{
+  "model": "website.faqitem",
+  "pk": 2,
+  "fields": {
+    "question": "Do you service all AC brands?",
+    "answer": "Yes — our technicians are factory-trained on all major split, window, and central AC brands.",
+    "order": 1,
+    "is_active": true
+  }
+},
+{
+  "model": "website.faqitem",
+  "pk": 3,
+  "fields": {
+    "question": "Is there a warranty on repairs?",
+    "answer": "Every repair is backed by a 90-day workmanship warranty, parts included.",
+    "order": 2,
+    "is_active": true
+  }
+},
+{
+  "model": "website.faqitem",
+  "pk": 4,
+  "fields": {
+    "question": "How do I pay for the service?",
+    "answer": "Cash, UPI, or card — you only pay once the work is complete and you're satisfied.",
+    "order": 3,
+    "is_active": true
+  }
+}
+]

@@ -1,5 +1,6 @@
 services:
   - type: web
+<<<<<<< HEAD
     name: puff-and-paws
     runtime: python
     plan: free
@@ -9,12 +10,24 @@ services:
     envVars:
       - key: PYTHON_VERSION
         value: 3.12.7
+=======
+    name: coolbreeze-ac-services
+    runtime: python
+    plan: free
+    rootDir: backend
+    buildCommand: "bash build.sh"
+    startCommand: "gunicorn config.wsgi:application"
+    envVars:
+      - key: PYTHON_VERSION
+        value: 3.12.6
+>>>>>>> a33b6b9d4ed4b484eb725e23700369122ea71a08
       - key: SECRET_KEY
         generateValue: true
       - key: DEBUG
         value: "False"
       - key: ALLOWED_HOSTS
         value: ".onrender.com"
+<<<<<<< HEAD
       - key: CSRF_TRUSTED_ORIGINS
         value: "https://*.onrender.com"
       - key: NODE_VERSION
@@ -25,3 +38,15 @@ services:
     # so the site always comes back looking right — it just means any edits
     # made from the live admin won't survive a redeploy. Add a paid plan +
     # disk back (see git history / README) if that becomes a problem.
+=======
+      - key: CORS_ALLOWED_ORIGINS
+        value: ""
+      - key: DJANGO_SUPERUSER_USERNAME
+        value: admin
+      - key: DJANGO_SUPERUSER_PASSWORD
+        value: admin12345
+      - key: DJANGO_SUPERUSER_EMAIL
+        value: admin@example.com
+      - key: WEB_CONCURRENCY
+        value: "2"
+>>>>>>> a33b6b9d4ed4b484eb725e23700369122ea71a08

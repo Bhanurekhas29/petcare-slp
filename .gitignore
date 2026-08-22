@@ -1,4 +1,5 @@
 # Python
+<<<<<<< HEAD
 backend/venv/
 __pycache__/
 *.pyc
@@ -6,15 +7,30 @@ backend/db.sqlite3
 backend/staticfiles/
 backend/media/
 backend/.env
+=======
+__pycache__/
+*.pyc
+backend_venv/
+*.sqlite3
+backend/staticfiles/
+backend/media/
+backend/frontend_build/
+
+# Env
+.env
+>>>>>>> a33b6b9d4ed4b484eb725e23700369122ea71a08
 
 # Node
 frontend/node_modules/
 frontend/dist/
+<<<<<<< HEAD
 backend/frontend_build/
 # Committed lockfile pins Windows-only native optional deps (rolldown/oxide),
 # which breaks npm install on Render's Linux build image. Let each environment
 # resolve its own lockfile instead.
 frontend/package-lock.json
+=======
+>>>>>>> a33b6b9d4ed4b484eb725e23700369122ea71a08
 
 # Editor/OS
 .DS_Store
