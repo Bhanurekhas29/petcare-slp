@@ -36,7 +36,7 @@ export default function FloatingActions({ siteSettings }) {
         <a
           href={`tel:${phone.replace(/[^\d+]/g, "")}`}
           aria-label="Call us"
-          className="group relative w-14 h-14 rounded-full bg-orange-500 hover:bg-orange-600 flex items-center justify-center text-white shadow-[0_10px_24px_-6px_rgba(242,121,42,0.55)] transition-all duration-300 hover:scale-110"
+          className="group relative w-14 h-14 rounded-full bg-sky-500 hover:bg-[#005f5f] flex items-center justify-center text-white shadow-[0_10px_24px_-6px_rgba(0,121,121,0.45)] transition-all duration-300 hover:scale-110"
         >
           <Phone className="w-6 h-6" />
           <span className="pointer-events-none absolute right-full mr-3 whitespace-nowrap rounded-md bg-ink text-white text-xs font-medium px-2.5 py-1.5 opacity-0 translate-x-1 transition-all duration-200 group-hover:opacity-100 group-hover:translate-x-0">

@@ -8,11 +8,11 @@ export default function FAQ({ faqs }) {
   if (!faqs?.length) return null;
 
   return (
-    <section id="faq" className="bg-white py-12 sm:py-16">
+    <section id="faq" className="py-12 sm:py-16" style={{ backgroundColor: "#FFE9AE" }}>
       <div className="max-w-[720px] mx-auto px-5 sm:px-8">
         <Reveal>
           <div className="text-center mb-8">
-            <span className="text-xs font-bold tracking-[0.16em] uppercase text-orange-600">Got Questions?</span>
+            <span className="text-xs font-bold tracking-[0.16em] uppercase text-sky-500">Got Questions?</span>
             <h2 className="mt-2.5 font-display font-bold text-ink text-[1.7rem] sm:text-[2.3rem]" style={{ textWrap: "balance" }}>
               Frequently Asked Questions
             </h2>
@@ -27,7 +27,9 @@ export default function FAQ({ faqs }) {
               return (
                 <div
                   key={faq.id}
-                  className={`rounded-[14px] overflow-hidden transition-colors duration-300 ${isOpen ? "bg-sky-200" : "bg-sky-100"}`}
+                  className={`rounded-[14px] overflow-hidden border transition-colors duration-300 ${
+                    isOpen ? "bg-sky-100 border-sky-300" : "bg-white border-black/10"
+                  }`}
                 >
                   <button
                     type="button"
@@ -37,7 +39,7 @@ export default function FAQ({ faqs }) {
                     {faq.question}
                     <span
                       className={`shrink-0 w-[26px] h-[26px] rounded-full flex items-center justify-center transition-all duration-300 ${
-                        isOpen ? "bg-orange-500 text-white rotate-45" : "bg-white text-orange-600"
+                        isOpen ? "bg-sky-500 text-white rotate-45" : "bg-white border border-black/10 text-sky-500"
                       }`}
                     >
                       <Plus size={14} />

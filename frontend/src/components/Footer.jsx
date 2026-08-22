@@ -22,12 +22,12 @@ export default function Footer({ siteSettings }) {
   const year = new Date().getFullYear();
 
   return (
-    <footer className="bg-sky-50 border-t border-ink/5 pt-10 pb-6 text-muted">
+    <footer className="bg-ink pt-10 pb-6 text-white/65">
       <div className="max-w-7xl mx-auto px-5 sm:px-8 grid sm:grid-cols-3 gap-8">
         <div>
-          <div className="flex items-center gap-2.5 text-ink font-display font-bold text-[1.1rem]">
-            <span className="w-9 h-9 rounded-[10px] bg-gradient-to-br from-orange-500 to-orange-400 flex items-center justify-center shrink-0">
-              <Snowflake size={18} className="text-white" />
+          <div className="flex items-center gap-2.5 text-white font-display font-bold text-[1.1rem]">
+            <span className="w-9 h-9 rounded-[10px] bg-white flex items-center justify-center shrink-0">
+              <Snowflake size={18} className="text-sky-500" />
             </span>
             {siteSettings?.site_name || "CoolBreeze"}
           </div>
@@ -41,7 +41,7 @@ export default function Footer({ siteSettings }) {
                 href={siteSettings.facebook_url}
                 target="_blank"
                 rel="noreferrer"
-                className="w-9 h-9 rounded-full bg-white border border-ink/10 flex items-center justify-center hover:bg-orange-500 hover:text-white hover:border-orange-500 transition-colors"
+                className="w-9 h-9 rounded-full bg-white/10 border border-white/15 flex items-center justify-center hover:bg-sky-500 hover:border-sky-500 transition-colors"
               >
                 <FacebookGlyph />
               </a>
@@ -51,7 +51,7 @@ export default function Footer({ siteSettings }) {
                 href={siteSettings.instagram_url}
                 target="_blank"
                 rel="noreferrer"
-                className="w-9 h-9 rounded-full bg-white border border-ink/10 flex items-center justify-center hover:bg-orange-500 hover:text-white hover:border-orange-500 transition-colors"
+                className="w-9 h-9 rounded-full bg-white/10 border border-white/15 flex items-center justify-center hover:bg-sky-500 hover:border-sky-500 transition-colors"
               >
                 <InstagramGlyph />
               </a>
@@ -60,18 +60,18 @@ export default function Footer({ siteSettings }) {
         </div>
 
         <div>
-          <h4 className="text-ink font-display font-semibold text-sm mb-4">Quick Links</h4>
+          <h4 className="text-white font-display font-semibold text-sm mb-4">Quick Links</h4>
           <ul className="flex flex-col gap-2.5">
-            <li><a href="#services" className="text-sm hover:text-orange-600 transition-colors">Services</a></li>
-            <li><a href="#process" className="text-sm hover:text-orange-600 transition-colors">Process</a></li>
-            <li><a href="#pricing" className="text-sm hover:text-orange-600 transition-colors">Pricing</a></li>
-            <li><a href="#gallery" className="text-sm hover:text-orange-600 transition-colors">Gallery</a></li>
-            <li><a href="#faq" className="text-sm hover:text-orange-600 transition-colors">FAQ</a></li>
+            <li><a href="#services" className="text-sm hover:text-sky-300 transition-colors">Services</a></li>
+            <li><a href="#process" className="text-sm hover:text-sky-300 transition-colors">Process</a></li>
+            <li><a href="#pricing" className="text-sm hover:text-sky-300 transition-colors">Pricing</a></li>
+            <li><a href="#gallery" className="text-sm hover:text-sky-300 transition-colors">Gallery</a></li>
+            <li><a href="#faq" className="text-sm hover:text-sky-300 transition-colors">FAQ</a></li>
           </ul>
         </div>
 
         <div>
-          <h4 className="text-ink font-display font-semibold text-sm mb-4">Contact</h4>
+          <h4 className="text-white font-display font-semibold text-sm mb-4">Contact</h4>
           <ul className="flex flex-col gap-2.5">
             {siteSettings?.phone && <li className="text-sm">{siteSettings.phone}</li>}
             {siteSettings?.email && <li className="text-sm">{siteSettings.email}</li>}
@@ -81,7 +81,7 @@ export default function Footer({ siteSettings }) {
         </div>
       </div>
 
-      <div className="max-w-7xl mx-auto px-5 sm:px-8 mt-8 pt-5 border-t border-ink/5 text-center text-xs">
+      <div className="max-w-7xl mx-auto px-5 sm:px-8 mt-8 pt-5 border-t border-white/10 text-center text-xs">
         © {year} {siteSettings?.site_name || "CoolBreeze"} AC Services. All rights reserved.
       </div>
     </footer>

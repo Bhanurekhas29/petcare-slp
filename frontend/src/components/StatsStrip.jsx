@@ -61,7 +61,7 @@ export default function StatsStrip() {
   }, []);
 
   return (
-    <section className="bg-orange-500 py-5 sm:py-6">
+    <section className="bg-sky-500 py-5 sm:py-6">
       <div ref={containerRef} className="max-w-7xl mx-auto px-5 sm:px-8">
         <div className="flex flex-wrap justify-center divide-x divide-white/25">
           {STATS.map((stat, i) => (
