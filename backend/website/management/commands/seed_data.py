@@ -1,10 +1,18 @@
 import os
+import shutil
+from pathlib import Path
+
+from django.conf import settings
+from django.core.management import call_command
 from django.core.management.base import BaseCommand
 from django.contrib.auth import get_user_model
 from website.models import (
     SiteSettings, HeroSection, Service, WhyChooseUsItem,
     ProcessStep, MaintenancePlan, Testimonial, FAQItem,
 )
+
+FIXTURE_PATH = Path(settings.BASE_DIR) / "fixtures" / "website_data.json"
+SEED_MEDIA_DIR = Path(settings.BASE_DIR) / "seed_media"
 
 
 class Command(BaseCommand):
@@ -22,6 +30,34 @@ class Command(BaseCommand):
         else:
             self.stdout.write(f"Superuser '{username}' already exists.")
 
+        # The free Render plan has no persistent disk, so both the DB and
+        # media/ are wiped on every deploy. Copy the real content images back
+        # in before loading data that references them, so ImageField values
+        # resolve to files that actually exist instead of 404ing.
+        self.copy_seed_media()
+
+        if not SiteSettings.objects.exists() and FIXTURE_PATH.exists():
+            call_command("loaddata", str(FIXTURE_PATH))
+            self.stdout.write(self.style.SUCCESS(f"Loaded content from {FIXTURE_PATH.name}."))
+        else:
+            self.seed_defaults()
+
+        self.stdout.write(self.style.SUCCESS("Seed data created successfully."))
+
+    def copy_seed_media(self):
+        if not SEED_MEDIA_DIR.exists():
+            return
+        for src in SEED_MEDIA_DIR.rglob("*"):
+            if src.is_dir():
+                continue
+            dest = Path(settings.MEDIA_ROOT) / src.relative_to(SEED_MEDIA_DIR)
+            if dest.exists():
+                continue
+            dest.parent.mkdir(parents=True, exist_ok=True)
+            shutil.copy2(src, dest)
+
+    def seed_defaults(self):
+        """Generic placeholder content, used only if no fixture is present."""
         SiteSettings.objects.get_or_create(pk=1, defaults=dict(
             site_name="CoolBreeze",
             site_tagline="AC Services",
@@ -101,5 +137,3 @@ class Command(BaseCommand):
             ]
             for i, (q, a) in enumerate(faqs):
                 FAQItem.objects.create(question=q, answer=a, order=i)
-
-        self.stdout.write(self.style.SUCCESS("Seed data created successfully."))
