@@ -107,6 +107,12 @@ STORAGES = {
     "staticfiles": {"BACKEND": "whitenoise.storage.CompressedManifestStaticFilesStorage"},
 }
 
+# Jazzmin's templates reference some static paths (e.g. "vendor/bootswatch")
+# that never resolve to an actual collected file. Under the strict manifest
+# storage above, WhiteNoise raises instead of falling back to the plain path,
+# which crashes the whole admin dashboard render with a 500 right after login.
+WHITENOISE_MANIFEST_STRICT = False
+
 MEDIA_URL = "media/"
 MEDIA_ROOT = BASE_DIR / "media"
 
