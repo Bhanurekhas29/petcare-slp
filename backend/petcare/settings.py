@@ -124,11 +124,11 @@ REST_FRAMEWORK = {
 # Jazzmin admin UI
 
 JAZZMIN_SETTINGS = {
-    'site_title': 'Puff & Paws Admin',
-    'site_header': 'Puff & Paws',
-    'site_brand': 'Puff & Paws Admin',
-    'welcome_sign': 'Welcome to the Puff & Paws content manager',
-    'copyright': 'Puff & Paws',
+    'site_title': 'Vetri Pet Care Admin',
+    'site_header': 'Vetri Pet Care',
+    'site_brand': 'Vetri Pet Care Admin',
+    'welcome_sign': 'Welcome to the Vetri Pet Care content manager',
+    'copyright': 'Vetri Pet Care',
     'search_model': [],
     'show_sidebar': True,
     'navigation_expanded': False,

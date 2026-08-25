@@ -18,7 +18,7 @@ class Command(BaseCommand):
             self.stdout.write('Superuser admin already exists')
 
         SiteSettings.objects.update_or_create(pk=1, defaults=dict(
-            site_name='Puff & Paws',
+            site_name='Vetri Pet Care',
             tagline='Artisan Dog Grooming Studio',
             est_year='2024',
             location_short='LONDON',

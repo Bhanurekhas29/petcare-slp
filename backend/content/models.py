@@ -3,7 +3,7 @@ from django.db import models
 
 class SiteSettings(models.Model):
     """Singleton: global site info used across the page (header, footer, floating icons)."""
-    site_name = models.CharField(max_length=100, default='Puff & Paws')
+    site_name = models.CharField(max_length=100, default='Vetri Pet Care')
     logo = models.ImageField(upload_to='site/', blank=True, null=True)
     tagline = models.CharField(max_length=200, blank=True, default='Artisan Dog Grooming Studio')
 

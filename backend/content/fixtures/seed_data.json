@@ -3,7 +3,7 @@
   "model": "content.sitesettings",
   "pk": 1,
   "fields": {
-    "site_name": "Puff & Paws",
+    "site_name": "Vetri Pet Care",
     "logo": "",
     "tagline": "Artisan Dog Grooming Studio",
     "est_year": "2024",

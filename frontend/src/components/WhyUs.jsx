@@ -10,7 +10,7 @@ export default function WhyUs({ points, siteSettings }) {
         <Reveal className="text-center max-w-2xl mx-auto mb-6">
           <p className="text-xs font-semibold tracking-[0.25em] uppercase text-cream">The Difference</p>
           <h2 className="mt-3 text-4xl md:text-5xl font-display italic text-cream">
-            Why {siteSettings?.site_name || 'Puff & Paws'}?
+            Why {siteSettings?.site_name || 'Vetri Pet Care'}?
           </h2>
         </Reveal>
 

@@ -12,30 +12,18 @@
   "dependencies": {
     "@tailwindcss/vite": "^4.3.3",
     "axios": "^1.19.0",
-<<<<<<< HEAD
     "framer-motion": "^13.1.0",
     "lucide-react": "^1.33.0",
     "react": "^19.2.8",
     "react-dom": "^19.2.8",
     "react-router-dom": "^7.18.2",
-=======
-    "lucide-react": "^1.33.0",
-    "react": "^19.2.8",
-    "react-dom": "^19.2.8",
->>>>>>> a33b6b9d4ed4b484eb725e23700369122ea71a08
     "tailwindcss": "^4.3.3"
   },
   "devDependencies": {
     "@types/react": "^19.2.17",
     "@types/react-dom": "^19.2.3",
-<<<<<<< HEAD
     "@vitejs/plugin-react": "^4.7.0",
     "oxlint": "^1.75.0",
     "vite": "^6.4.3"
-=======
-    "@vitejs/plugin-react": "^6.0.4",
-    "oxlint": "^1.75.0",
-    "vite": "^8.2.0"
->>>>>>> a33b6b9d4ed4b484eb725e23700369122ea71a08
   }
 }
